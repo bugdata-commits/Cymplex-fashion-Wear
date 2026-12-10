@@ -9,6 +9,6 @@
 - [x] Product detail and purchase options
   - Provide product detail pages with imagery, product information, and purchase options.
   - Preserve clear variant selection and add-to-cart behavior.
-- [ ] Cart and checkout handoff
-  - Provide a shopping cart and Shopify-powered checkout as requested in the confirmed blueprint.
-  - Shopify was not selected as an active integration, so do not claim live catalog, inventory, payments, or Shopify checkout are connected; implement a clear frontend cart and checkout-ready handoff state until a store is connected. The frontend cart is implemented; the live Shopify connection remains pending.
+- [ ] Cart and generic checkout handoff
+  - Provide a shopping cart and a clear checkout action.
+  - Keep checkout unconnected in this preview until the client’s preferred commerce/payment setup is supplied; do not add third-party commerce branding or signup.
