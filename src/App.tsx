@@ -17,13 +17,13 @@ type CartLine = { id: string; qty: number };
 type View = { kind: 'home' } | { kind: 'product'; slug: string } | { kind: 'collection'; slug: string };
 
 const images = {
-  brand: '/images/cymplex-store-display.jpg',
-  shorts: '/images/reflective-shorts.jpg',
-  joggers: '/images/utility-joggers.jpg',
-  jackets: '/images/track-jackets.jpg',
-  greySet: '/images/grey-reflective-set.jpg',
-  blueSet: '/images/blue-colourblock-set.jpg',
-  logo: '/images/cymplex-logo.webp',
+  brand: `${import.meta.env.BASE_URL}images/cymplex-store-display.jpg`,
+  shorts: `${import.meta.env.BASE_URL}images/reflective-shorts.jpg`,
+  joggers: `${import.meta.env.BASE_URL}images/utility-joggers.jpg`,
+  jackets: `${import.meta.env.BASE_URL}images/track-jackets.jpg`,
+  greySet: `${import.meta.env.BASE_URL}images/grey-reflective-set.jpg`,
+  blueSet: `${import.meta.env.BASE_URL}images/blue-colourblock-set.jpg`,
+  logo: `${import.meta.env.BASE_URL}images/cymplex-logo.webp`,
 };
 
 const products: Product[] = [
