@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Home | Cymplex"},{"path":"/products/:slug","title":"Product | Cymplex"},{"path":"/collections/:slug","title":"Collection | Cymplex"}]}
